@@ -1,7 +1,5 @@
 Welcome to the Capstone_Project wiki!
 
-Overview
-
 # Integrative Analysis of Breast Cancer Outcomes Using Gene Expression and Clinical Data
 **Purpose:
 Breast cancer is one of the most prevalent cancers among women.
